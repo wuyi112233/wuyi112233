@@ -7,6 +7,11 @@ University student building with AI agents. I turn everyday ideas into working t
 - 🤖 **Agent automation** — browser automation in a local agent browser, WeChat/PC bridges, scheduled research briefings
 - ☁️ **Free cloud compute** — orchestrating Kaggle / Colab / Lightning / Databricks as a small compute team
 
+## Latest project
+
+- 🔭 **[github-hotspot-tracker](https://github.com/wuyi112233/github-hotspot-tracker)** — a zero-dependency Python CLI that finds fast-rising open-source repos via the public GitHub Search API and renders Markdown/JSON/CSV briefs. Now at v0.5.0 (`--min-forks` filter, sort by stars/forks/updated, rate-limit retry with backoff), with unit tests and a changelog; I iterate on it daily.
+- 📬 Applied to **Codex for Open Source** (2026-12-15, rolling review) and **Grok for Builders** — both awaiting review.
+
 Interested in Grok Build and the Grok API for coding agents and research tooling.
 
 - 🐦 X: [@Fghjst5m](https://x.com/Fghjst5m) — building in public with AI agents
