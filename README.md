@@ -9,7 +9,7 @@ University student building with AI agents. I turn everyday ideas into working t
 
 ## Latest project
 
-- 🔭 **[github-hotspot-tracker](https://github.com/wuyi112233/github-hotspot-tracker)** — a zero-dependency Python CLI that finds fast-rising open-source repos via the public GitHub Search API and renders Markdown/JSON/CSV briefs. Now at v0.13.0 (`--owner` / `--license` / `--exclude-forks` / `--keyword` / `--exclude-archived` / `--exclude-topic` / `--active-days` filters, star and fork ranges via `--min/max-stars` and `--min/max-forks`, `--sort` + `--order asc|desc` ranking, CSV formula-injection guard, rate-limit retry honoring `Retry-After` in seconds and HTTP-date form), with 25 unit tests and a changelog; I iterate on it daily.
+- 🔭 **[github-hotspot-tracker](https://github.com/wuyi112233/github-hotspot-tracker)** — a zero-dependency Python CLI that finds fast-rising open-source repos via the public GitHub Search API and renders Markdown/JSON/CSV briefs. Now at v0.15.0 (`--owner` / `--license` / `--exclude-forks` / `--keyword` / `--exclude-archived` / `--exclude-topic` / `--exclude-owner` / `--exclude-language` / `--active-days` filters, star and fork ranges via `--min/max-stars` and `--min/max-forks`, `--sort` + `--order asc|desc` ranking, CSV formula-injection guard, rate-limit retry honoring `Retry-After` in seconds and HTTP-date form), with 29 unit tests and a changelog; I iterate on it daily.
 - 📬 Applied to **Codex for Open Source** (2026-12-15, rolling review) and **Grok for Builders** — both awaiting review.
 
 Interested in Grok Build and the Grok API for coding agents and research tooling.
